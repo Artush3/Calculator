@@ -1,0 +1,38 @@
+html {
+    background-color: var(--color-light);
+}
+
+body {
+    @include flex(center, center);
+
+    font-size: var(--font-size-32);
+    font-family: var(--font-family-primary);
+    color: var(--color-light);
+}
+
+h1, .h1 {
+    font-weight: var(--font-weight-light);
+    font-size: var(--font-size-40);
+}
+
+a,
+button,
+label,
+input,
+textarea,
+select,
+svg * {
+    transition-duration: var(--transition-duration);
+}
+
+button {
+    padding: 0;
+    background-color: transparent;
+    border: none;
+}
+
+:focus-visible {
+    outline: 2px dashed var(--color-accent);
+    outline-offset: 2px;
+    transition-duration: 0s !important;
+}

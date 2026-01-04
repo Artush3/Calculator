@@ -1,0 +1,11 @@
+.screen {
+    text-align: end;
+}
+
+.prevOperand {
+    color: var(--color-grey-dark);
+}
+
+.currentOperand, .prevOperand {
+    overflow: scroll;
+}

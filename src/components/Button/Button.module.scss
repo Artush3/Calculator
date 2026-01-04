@@ -1,0 +1,37 @@
+.button {
+    color: var(--color-light);
+    border-radius: var(--radius-24);
+
+    &:active {
+        scale: .9;
+    }
+
+    &.special, &.default {
+        @include hover {
+            border: var(--border-accent);
+        }
+    }
+
+    &.default {
+        background-color: var(--color-dark-alt2);
+        border: var(--border-grey);
+
+        &:last-child {
+            grid-column: 1 / -1;
+        }
+    }
+
+    &.special {
+        background-color: var(--color-grey-dark);
+        border: var(--border-grey-dark);
+    }
+
+    &.arithmetic {
+        background-color: var(--color-accent);
+        border: var(--border-accent);
+
+        @include hover {
+            border: var(--border-light);
+        }
+    }
+}
