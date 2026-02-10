@@ -1,3 +1,17 @@
+$screen-sm: 576px;
+
+@mixin screen-sm-above {
+    @media (width > $screen-sm) {
+        @content;
+    }
+}
+
+@mixin screen-sm {
+    @media (width <= $screen-sm) {
+        @content;
+    }
+}
+
 @mixin hover($hasActiveEffectOnMobile: true) {
     @media (any-hover: hover) {
         &:hover {

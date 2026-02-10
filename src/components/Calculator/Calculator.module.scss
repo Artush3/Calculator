@@ -6,4 +6,12 @@
 
     background-color: var(--color-dark-alt1);
     border-radius: var(--radius-44);
+
+    @include screen-sm {
+        width: 100dvw;
+        height: 100dvh;
+        border-radius: 0;
+
+        justify-content: space-between;
+    }
 }
